@@ -1,3 +1,52 @@
 <resources>
-    <string name="app_name">KotlinLab4</string>
+    <string name="app_name">My Izhevsk</string>
+    <string name="nav_categories">Places in Izhevsk</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About App</string>
+
+    <string name="cat_parks">Parks &amp; Walks</string>
+    <string name="cat_museums">Museums &amp; History</string>
+    <string name="cat_food">Cafés &amp; Restaurants</string>
+
+    <string name="park_1_name">Kirov Park</string>
+    <string name="park_1_desc">A large forest park in Izhevsk with walking alleys, sports areas, and views of the pond.</string>
+    <string name="park_2_name">Gorky Summer Garden</string>
+    <string name="park_2_desc">The city’s oldest park with rides, a Ferris wheel, and the historic atmosphere of central Izhevsk.</string>
+    <string name="park_3_name">Izhevsk Pond Embankment</string>
+    <string name="park_3_desc">The city’s main promenade with wide stairways, viewpoints, and beautiful panoramas over the water.</string>
+    <string name="park_4_name">State Zoo of Udmurtia</string>
+    <string name="park_4_desc">A large modern zoo in Izhevsk with spacious grounds, rare animals, and easy walking routes.</string>
+
+    <string name="mus_1_name">M. T. Kalashnikov Museum</string>
+    <string name="mus_1_desc">A modern museum of Izhevsk’s arms-making history dedicated to Mikhail Kalashnikov and firearms design.</string>
+    <string name="mus_2_name">National Museum of Udmurtia</string>
+    <string name="mus_2_desc">The republic’s main local history museum, housed in the historic Arsenal building with exhibitions on nature, culture, and regional history.</string>
+    <string name="mus_3_name">Izhmash Museum</string>
+    <string name="mus_3_desc">A museum in the oldest stone building in Izhevsk, where you can trace the history of the legendary factory.</string>
+    <string name="mus_4_name">Udmurt Museum of Fine Arts</string>
+    <string name="mus_4_desc">Russian, Western European, and Udmurt art collections, plus rotating exhibitions.</string>
+
+    <string name="food_1_name">Mama Pizza</string>
+    <string name="food_1_desc">A popular family café with pizza, pasta, desserts, and an easy format for groups and family dinners.</string>
+    <string name="food_2_name">Karavella</string>
+    <string name="food_2_desc">A grill café with panoramic views of the Izhevsk pond, fire-cooked dishes, and a relaxed evening atmosphere.</string>
+    <string name="food_3_name">Coffee Seven</string>
+    <string name="food_3_desc">One of Izhevsk’s most recognizable coffee shops with breakfast, pastries, and a calm city vibe.</string>
+    <string name="food_4_name">Perepechkin</string>
+    <string name="food_4_desc">A great place to try traditional Udmurt perepechi fresh from the oven and quick local street food.</string>
+
+    <string name="about_title">About App</string>
+    <string name="about_app_description">A guide to the most interesting places in Izhevsk.</string>
+    <string name="about_version">Version 1.0</string>
+    <string name="about_developer">Developer: Grigoriy Korepanov</string>
+
+    <string name="settings_notifications">Enable Notifications</string>
+    <string name="settings_dark_theme">Dark Theme</string>
+    <string name="settings_language">App Language</string>
+    <string name="settings_save">Save Changes</string>
+
+    <string name="settings_language_system">System</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_russian">Russian</string>
+    <string name="settings_saved">Settings saved</string>
 </resources>
