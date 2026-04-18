@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Мой Ижевск</string>
+    <string name="nav_categories">Места Ижевска</string>
+    <string name="nav_settings">Настройки</string>
+    <string name="nav_about">О приложении</string>
+
+    <string name="cat_parks">Парки и прогулки</string>
+    <string name="cat_museums">Музеи и история</string>
+    <string name="cat_food">Кафе и рестораны</string>
+
+    <string name="park_1_name">Парк имени С. М. Кирова</string>
+    <string name="park_1_desc">Крупная лесопарковая зона Ижевска с прогулочными аллеями, спортивными площадками и видами на пруд.</string>
+    <string name="park_2_name">Летний сад им. М. Горького</string>
+    <string name="park_2_desc">Старейший парк города с аттракционами, колесом обозрения и исторической атмосферой центра Ижевска.</string>
+    <string name="park_3_name">Набережная Ижевского пруда</string>
+    <string name="park_3_desc">Главная прогулочная набережная города с широкими лестницами, смотровыми точками и красивыми панорамами воды.</string>
+    <string name="park_4_name">Государственный зоопарк Удмуртии</string>
+    <string name="park_4_desc">Большой современный зоопарк Ижевска с просторной территорией, редкими животными и удобными маршрутами для прогулки.</string>
+
+    <string name="mus_1_name">Музей имени М. Т. Калашникова</string>
+    <string name="mus_1_desc">Современный музей оружейной истории Ижевска, посвященный Михаилу Калашникову и развитию стрелкового дела.</string>
+    <string name="mus_2_name">Национальный музей УР им. Кузебая Герда</string>
+    <string name="mus_2_desc">Главный краеведческий музей республики в историческом здании Арсенала с экспозициями о природе, культуре и истории края.</string>
+    <string name="mus_3_name">Музей «Ижмаш»</string>
+    <string name="mus_3_desc">Музей в старейшем каменном здании Ижевска, где можно проследить историю легендарного оружейного завода.</string>
+    <string name="mus_4_name">Музей изобразительных искусств Удмуртии</string>
+    <string name="mus_4_desc">Коллекции русского, западноевропейского и удмуртского искусства, а также временные художественные выставки.</string>
+
+    <string name="food_1_name">Mama Pizza</string>
+    <string name="food_1_desc">Популярное семейное кафе: пицца, паста, десерты и удобный формат для компании или семейного ужина.</string>
+    <string name="food_2_name">Каравелла</string>
+    <string name="food_2_desc">Гриль-кафе с панорамным видом на Ижевский пруд, блюдами на огне и атмосферой вечерней прогулки у воды.</string>
+    <string name="food_3_name">Кофе Семь</string>
+    <string name="food_3_desc">Одна из самых узнаваемых городских кофеен Ижевска с завтраками, выпечкой и спокойной атмосферой.</string>
+    <string name="food_4_name">Перепечкин</string>
+    <string name="food_4_desc">Хорошее место, чтобы попробовать удмуртские перепечи из печи и быстрый локальный стритфуд.</string>
+
+    <string name="about_title">О приложении</string>
+    <string name="about_app_description">Путеводитель по самым интересным местам Ижевска.</string>
+    <string name="about_version">Версия 1.0</string>
+    <string name="about_developer">Разработчик: Григорий Корепанов</string>
+
+    <string name="settings_notifications">Включить уведомления</string>
+    <string name="settings_dark_theme">Темная тема</string>
+    <string name="settings_language">Язык приложения</string>
+    <string name="settings_save">Сохранить изменения</string>
+    <string name="settings_language_system">Системный</string>
+    <string name="settings_language_english">Английский</string>
+    <string name="settings_language_russian">Русский</string>
+    <string name="settings_saved">Настройки сохранены</string>
+</resources>
